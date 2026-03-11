@@ -25,3 +25,7 @@ Thumbs.db
 
 # Build output
 dist/
+
+# Backup / scratch files
+*-old.js
+*.bak
